@@ -6,6 +6,7 @@
 ## Examples of Other Registries
 - http://environment.data.gov.au/def
 - http://registry.it.csiro.au/
+- http://registry.it.csiro.au/sandbox/_student
 - http://environment.data.gov.uk/registry/
 - http://location.data.gov.uk/registry/
 - http://registry-training.epimorphics.net/registry/
