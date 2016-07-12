@@ -18,6 +18,7 @@
 - On the Undo/Redo tab on the left click Apply
 - Paste in the contents of the RDF Skeleton `json` file matching the chosen Excel file
 - Perform Operations
+- If any changes need to be made to the RDF Skeleton in Edit RDF Skeleton, make sure to Extract the last step (from the Undo/Redo tab) and save the json in the RDF Skeleton json file.
 - Export as Turtle
 - See the Tips section below to create the `skos:member` list at the top of the Turtle file
 
