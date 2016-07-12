@@ -12,22 +12,38 @@
 - http://registry-training.epimorphics.net/registry/
 - http://codes.wmo.int/
 
-## Tips
-To create the skos:member list at the top of the ttl file:
+## Creating the Turtle Files From Excel
+- Download, install and run [OpenRefine](openrefine.org/)
+- Create a project with the Excel file
+- On the Undo/Redo tab on the left click Apply
+- Paste in the contents of the RDF Skeleton `json` file matching the chosen Excel file
+- Perform Operations
+- Export as Turtle
+- See the Tips section below to create the `skos:member` list at the top of the Turtle file
 
-In Notepad++ copy body to a new document and apply the following Find and Replace. Then copy the result back to the original file. There will be a small amount of cleanup left to do for the skos:member list.
+## Creating the LDR
+- Open `upload.sh` and fill in the username and password.
+- Make sure the IP address of LDR location is correct. (`http://resources.usgin.org/uri-gin/dtr/` redirects to this IP but using the domain for upload doesn't work)
+- Run `upload.sh`
+
+`$ ./upload.sh`
+
+## Tips
+To create the `skos:member` list at the top of the `ttl` file:
+
+In Notepad++ copy body to a new document and apply the following Find and Replace. Then copy the result back to the original file. There will be a small amount of cleanup left to do for the `skos:member` list.
 
 Find what:
 
->( a skos:Concept.*?)^<
+`>( a skos:Concept.*?)^<`
 
 OR
 
->( a owl:Class.*?)^<
+`>( a owl:Class.*?)^<`
 
 Replace with:
 
-> ; \r  skos:member <
+`> ; \r  skos:member <`
 
 
 Turn on Regular Expression and check matches newline
